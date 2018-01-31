@@ -1,0 +1,1 @@
+List of functions on heroku backend in index.js file and their use cases 
